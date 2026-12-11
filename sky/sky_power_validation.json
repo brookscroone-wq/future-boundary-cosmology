@@ -1,0 +1,27 @@
+{
+  "single_quadrupole_ratio": 0.75,
+  "size": 0.0013498980316300933,
+  "quadrupole_exact_power": 0.0026943556489413276,
+  "two_multipole_ratios": [
+    0.45,
+    0.75
+  ],
+  "cdf_by_inversion": [
+    0.0013498980316300933,
+    0.015296615457773333
+  ],
+  "cdf_by_convolution": [
+    0.001349898426054103,
+    0.015296615443133233
+  ],
+  "monte_carlo_size_power": [
+    0.0013985,
+    0.015315
+  ],
+  "mc_standard_error": [
+    2.6424838672639044e-05,
+    8.683447119376038e-05
+  ],
+  "simulated_skies": 2000000,
+  "seed": 1729
+}

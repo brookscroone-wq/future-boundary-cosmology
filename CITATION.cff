@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or its generated results, please cite this version."
+type: software
+title: "Future Boundary Cosmology: Tensor transfer and CMB B-mode forecasts"
+version: "1.0.0"
+authors:
+  - family-names: Croone
+    given-names: Brooks
+abstract: >-
+  Research software for testing a quadratic future-boundary condition on cosmological
+  tensor modes. The release includes terminal transfer calculations, full-sky CAMB
+  projections, likelihood and power calculations, reproducibility checks, and
+  reference outputs. The software is licensed under MIT. Generated tables, simulation
+  results, and figures are licensed under CC BY 4.0.
+license: MIT
+keywords:
+  - cosmology
+  - cosmic microwave background
+  - gravitational waves
+  - reproducibility

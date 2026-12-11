@@ -1,0 +1,97 @@
+{
+  "method": {
+    "numpy_version_used": "2.3.5",
+    "generator": "numpy.random.Generator(PCG64)",
+    "seed": 20261210,
+    "baseline_sample_size": 400000,
+    "importance_weights": "exp(-(a+b)^2/2), common draws for both examples",
+    "kish_effective_sample_size": 297936.79371594446,
+    "mc_values": "Self-normalized weighted second moments about known zero means",
+    "mc_se": "Influence-function SE of the self-normalized importance estimator"
+  },
+  "deterministic": {
+    "data_epochs": [
+      0.0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "terminal_epoch": 1.0,
+    "effective_initial_covariance": [
+      [
+        0.6666666666666666,
+        -0.3333333333333333
+      ],
+      [
+        -0.3333333333333333,
+        0.6666666666666666
+      ]
+    ],
+    "rank_of_observation_covariance": 2,
+    "rank_of_endpoint_decrement": 1,
+    "terminally_weighted_observation_covariance": [
+      [
+        0.6666666666666667,
+        0.5833333333333333,
+        0.5,
+        0.41666666666666663
+      ],
+      [
+        0.5833333333333333,
+        0.5416666666666666,
+        0.5,
+        0.45833333333333337
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.41666666666666663,
+        0.45833333333333337,
+        0.5,
+        0.5416666666666667
+      ]
+    ],
+    "max_abs_error_forward_equivalence": 1.1102230246251565e-16,
+    "mc_cov_first_and_last_observations": {
+      "exact": 0.41666666666666663,
+      "estimate": 0.4171524017101071,
+      "monte_carlo_se": 0.0010149450679988363,
+      "signed_error_in_mc_se": 0.4785825940296283
+    }
+  },
+  "active_innovation": {
+    "terminally_weighted_observation_covariance": [
+      [
+        0.6666666666666667,
+        0.33333333333333337
+      ],
+      [
+        0.33333333333333337,
+        0.6666666666666667
+      ]
+    ],
+    "baseline_innovation_variance_for_every_primordial_variance": 1.0,
+    "mc_variance_initial": {
+      "exact": 0.6666666666666667,
+      "estimate": 0.6662290147058229,
+      "monte_carlo_se": 0.0015607326921015282,
+      "signed_error_in_mc_se": -0.2804144252623997
+    },
+    "mc_variance_innovation": {
+      "exact": 0.6666666666666667,
+      "estimate": 0.6652109726077486,
+      "monte_carlo_se": 0.0015546727271068222,
+      "signed_error_in_mc_se": -0.9363347240464447
+    },
+    "mc_cov_initial_innovation": {
+      "exact": -0.33333333333333337,
+      "estimate": -0.33210215066095444,
+      "monte_carlo_se": 0.0013243922804523865,
+      "signed_error_in_mc_se": 0.9296208461426396
+    }
+  }
+}

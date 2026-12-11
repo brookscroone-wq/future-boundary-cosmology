@@ -1,0 +1,34 @@
+{
+  "low_q_coefficient": 1.4051509573658392,
+  "q_check": 0.002,
+  "coefficient_at_q_check": 1.4051479067245243,
+  "chi_star_H0_over_c": 3.1170157067586577,
+  "fixed_k_Mpc_inv": 0.00022482220016355452,
+  "one_at_a_time_variations": [
+    {
+      "H0": 67.4,
+      "Omega_m": 0.315,
+      "suppression_percent_alpha1": 2.7622784288818036
+    },
+    {
+      "H0": 66.9,
+      "Omega_m": 0.315,
+      "suppression_percent_alpha1": 2.5704263317330223
+    },
+    {
+      "H0": 67.9,
+      "Omega_m": 0.315,
+      "suppression_percent_alpha1": 2.9601941476525173
+    },
+    {
+      "H0": 67.4,
+      "Omega_m": 0.308,
+      "suppression_percent_alpha1": 2.6129702593973847
+    },
+    {
+      "H0": 67.4,
+      "Omega_m": 0.322,
+      "suppression_percent_alpha1": 2.9112288516039087
+    }
+  ]
+}

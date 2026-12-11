@@ -1,0 +1,24 @@
+{
+  "positive_grid_count": 129,
+  "null_draws": 4000000,
+  "alternative_draws": 240000,
+  "seeds": [
+    21233,
+    31939
+  ],
+  "anchor_alpha": 17011.223,
+  "null_critical": 4.794258975644045,
+  "null_discordant": 73,
+  "null_critical_interval": [
+    4.790735301944711,
+    4.796940387497843
+  ],
+  "target_size": 0.0013498980316300933,
+  "power_at_anchor": 0.5002830696316489,
+  "alpha50": 17000.30753129632,
+  "alpha50_approx_joint_MC95": [
+    16973.497900517574,
+    17026.77636506947
+  ],
+  "method": "paired difference in tail probabilities; normal intervals for discordant indicators, Bonferroni, rounded up"
+}
