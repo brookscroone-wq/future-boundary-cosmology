@@ -40,6 +40,6 @@ The calculations were developed with OpenAI Codex. CAMB is installed separately 
 
 ## Citation and reuse
 
-Brooks Croone. *Future Boundary Cosmology: Tensor transfer and CMB B-mode forecasts*, version 1.0.0. Software citation metadata is available in [CITATION.cff](CITATION.cff).
+Brooks Croone. *Future Boundary Cosmology: Tensor transfer and CMB B-mode forecasts*, version 1.0.0. Zenodo. [DOI 10.5281/zenodo.25079122](https://doi.org/10.5281/zenodo.25079122). Software citation metadata is available in [CITATION.cff](CITATION.cff).
 
 The code is available under the MIT License. Generated tables, simulation results, and figures use Creative Commons Attribution 4.0 International. [License terms](LICENSE)

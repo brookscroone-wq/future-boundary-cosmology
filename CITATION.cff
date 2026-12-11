@@ -3,6 +3,8 @@ message: "If you use this software or its generated results, please cite this ve
 type: software
 title: "Future Boundary Cosmology: Tensor transfer and CMB B-mode forecasts"
 version: "1.0.0"
+doi: "10.5281/zenodo.25079122"
+repository-code: "https://github.com/brookscroone-wq/future-boundary-cosmology"
 authors:
   - family-names: Croone
     given-names: Brooks
