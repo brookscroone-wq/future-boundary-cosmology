@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this numerical supplement when using the code or results. See LICENSE for the terms applying to each file type."
+type: software
+title: "When Does a Smooth Primordial Cutoff Hide a Future Tensor Boundary? Numerical Supplement"
+version: "1.0.0"
+authors:
+  - family-names: Croone
+    given-names: Brooks
+abstract: >-
+  Reproducibility materials for a study of the distinguishability of a finite
+  statistical weight on the future tensor metric and a one-scale primordial
+  cutoff in scalar and tensor cosmic microwave background spectra. Includes
+  covariance tables, probability calculations, an inflationary reconstruction,
+  a short-wavelength sensitivity test, and code to reproduce the figures.
+  Code is licensed under MIT. Generated results and figures use CC BY 4.0.
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - cosmology
+  - primordial gravitational waves
+  - cosmic microwave background
+  - hypothesis testing

@@ -1,22 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this software or its generated results, please cite this version."
+message: "Please cite the working paper and identify the exact Git commit used. See cutoff-numerics/CITATION.cff for the numerical supplement."
 type: software
-title: "Future Boundary Cosmology: Tensor transfer and CMB B-mode forecasts"
-version: "1.0.0"
-doi: "10.5281/zenodo.25079122"
+title: "When does a smooth primordial cutoff hide a future tensor boundary? A test with scalar and tensor CMB spectra"
 repository-code: "https://github.com/brookscroone-wq/future-boundary-cosmology"
 authors:
   - family-names: Croone
     given-names: Brooks
 abstract: >-
-  Research software for testing a quadratic future-boundary condition on cosmological
-  tensor modes. The release includes terminal transfer calculations, full-sky CAMB
-  projections, likelihood and power calculations, reproducibility checks, and
-  reference outputs. The software is licensed under MIT. Generated tables, simulation
-  results, and figures are licensed under CC BY 4.0.
+  Code for comparing scalar and tensor CMB spectra under a future tensor
+  weight and a smooth primordial cutoff. The working paper is unreviewed.
+  MIT covers the original software, CC BY 4.0 covers generated results and
+  figures, and the manuscript is excluded from both licenses.
 license: MIT
 keywords:
   - cosmology
   - cosmic microwave background
   - gravitational waves
-  - reproducibility
+  - statistical power

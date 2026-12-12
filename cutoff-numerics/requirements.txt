@@ -1,0 +1,7 @@
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+camb==1.6.6
+cobaya==3.6.2
+# Optional for stat_review/certify.py
+python-flint==0.9.0

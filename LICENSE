@@ -3,10 +3,14 @@ Future Boundary Cosmology — Brooks Croone
 Software and its documentation are distributed under the MIT License.
 See LICENSES/MIT.txt.
 
-The generated CSV tables, JSON results, and PDF figures are distributed under
+Generated results (including CSV, JSON and NPZ files) and figures are distributed under
 the Creative Commons Attribution 4.0 International license (CC BY 4.0).
 See LICENSES/CC-BY-4.0.txt and https://creativecommons.org/licenses/by/4.0/.
 For attribution, credit Brooks Croone, identify the software version, link to
 the license, and indicate changes if you made any.
 
 Dependencies are distributed separately under their respective licenses.
+
+The manuscript primordial-cutoff.pdf is a separate work by Brooks Croone.
+The software and generated-results licenses do not license the manuscript.
+Included prior work retains its original notices.
